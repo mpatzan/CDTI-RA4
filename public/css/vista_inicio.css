@@ -1,0 +1,34 @@
+body {
+  margin: 0; 
+   background-color: white;
+}
+.contenido{
+  text-align: center; /* Centra el texto horizontalmente */
+  margin-top: 40px;   /* Añade 20 píxeles de margen en la parte superior */
+  color: black;        /* Cambia el color del texto */
+}
+.barra {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  background-color: #333; /* Color de fondo */
+  padding: 10px 20px; /* Relleno */
+}
+.barra a{
+    color: white; /* Color del texto de los enlaces */
+  font-size: 18px;
+  }
+
+
+.pie-de-pagina {
+  position: fixed;
+  bottom: 0;
+  width: 100%;
+  background-color: #0d6efd; color:#fff;
+}
+.imagen-inicio{
+display: block;
+  margin: 0 auto;
+ height: 500px;
+  width: 700px;
+}
